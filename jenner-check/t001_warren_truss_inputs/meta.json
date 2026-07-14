@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_warren_truss_inputs",
+  "source_file": "utl-altair-slc-educational-simplified-three-node-warren-truss-subjected-to-dead-loads.sas",
+  "source_blob_sha": "14c022eccd41c1e4f486d559b3fc8715ee433e7a",
+  "source_commit": "74f5e3b6fe4a8ab204da0e9a7f5b356208b8c9a0",
+  "notes": "The three self-contained DATA steps (nodes_df/elements_df/loads_df via cards4) that build the Warren-truss geometry, elements and dead-load input; upstream libname workx (d:/wpswrkx, an Altair SLC path) rewritten to WORK, informat/input/validvarname=v7 kept verbatim, PROC PRINT of each dataset added to mirror the upstream tail."
+}
