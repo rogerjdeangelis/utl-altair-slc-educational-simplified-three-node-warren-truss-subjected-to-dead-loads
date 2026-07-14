@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-07-14T05:29:54Z",
+  "_captured_run_id": "r_4f850cb45dab4696b41f678e2c192419",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.nodes_df (3 rows, 3 columns).",
+    "NOTE: Wrote work.elements_df (3 rows, 4 columns).",
+    "NOTE: Wrote work.loads_df (1 rows, 4 columns).",
+    "NOTE: PROC PRINT completed: 3 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
